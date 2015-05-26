@@ -45,7 +45,8 @@ in 'modern openGL', version 3 on my computer. However, I believe 2.0 should be f
 <p>
 <h4>Installation procedure</h4>
 <ol>
-<li>Download this repository to your computer.</li>
+<li>Download this repository to your computer. To this end go to the directory you would like to have the program in and say <pre>git clone https://github.com/kochsoft/free_sentinel_gl
+</pre></li>
 <li>Within ./build say <code>cmake .</code> (mind the period symbol! It is important) to parse CMakeLists.txt into everything needed in order to</li>
 <li>still within ./build say <code>make</code></li>
 </ol>
