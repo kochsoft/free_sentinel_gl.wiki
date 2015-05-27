@@ -28,7 +28,7 @@ consciousness that is the player) to progress into a new landscape.
 <img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/caught_by_meanie.png" alt="Caught by a meanie" width=300 />
 </td>
 <tr>
-<td>Defeated</td>
+<td>Turned into a tree</td>
 <td>Caught by a meanie</td>
 </tr>
 </table> 
