@@ -20,6 +20,7 @@ consciousness that is the player) to progress into a new landscape.
 <img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/caught_by_meanie.png" alt="Synthoid perspective after the game begins" width=200 />
 </td>
   </tr>
+<tr><td>Planning the ascend</td><td>In the vales</td><td>Caught by a menaie</td></tr>
 </table> 
 </p>
 <p>
