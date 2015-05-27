@@ -16,6 +16,8 @@ consciousness that is the player) to progress into a new landscape.
 <img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/sentinel_complete_150526.png" alt="Panorama view of a simple level" width=300 />
 </td><td>
 <img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/under_attack.png" alt="Synthoid perspective after the game begins" width=300 />
+</td><td>
+<img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/caught_by_meanie.png" alt="Synthoid perspective after the game begins" width=300 />
 </td>
   </tr>
 </table> 
