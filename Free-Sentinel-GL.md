@@ -2,7 +2,7 @@
 <p>
 This remake of the 1986 C64 Firebird classic 'The Sentinel' was written by me, Markus-Hermann Koch,
 during the weeks between April 29th 2015 and May 25th 2015 as a self-tutoring project in order
-to learn how to work with openGL in C++. It is also my very first GitHub online project which I declare to be open source under GPL 3! :-)
+to learn how to work with openGL in C++. It is also my very first GitHub online project which I hereby declare to be open source under hte GPL 3! :-)
 </p>
 <p>
 The object of the game is to ascend the mountain and replace the Sentinel on the top
