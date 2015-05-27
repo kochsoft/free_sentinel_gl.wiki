@@ -51,8 +51,7 @@ On a Linux environment you are going to need
 <ol>
 <li>cmake support for compilation</li>
 <li>Qt >=5.4</li>
-<li>appropriate openGL support (TODO: Specify! At any rate the shaders are written
-in 'modern openGL', version 3.0 on my computer. However, I believe 2.0 should be fine).</li>
+<li>appropriate openGL support. GLSL shaders use '#version 120' i.e. they require openGL 2.1. The program is tested using openGL version 3.0 though.</li>
 </ol>
 </p>
 <p>
