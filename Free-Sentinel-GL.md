@@ -42,7 +42,7 @@ On a Linux environment you are going to need
 <li>cmake support for compilation</li>
 <li>Qt >=5.4</li>
 <li>appropriate openGL support (TODO: Specify! At any rate the shaders are written
-in 'modern openGL', version 3 on my computer. However, I believe 2.0 should be fine).</li>
+in 'modern openGL', version 3.0 on my computer. However, I believe 2.0 should be fine).</li>
 </ol>
 </p>
 <p>
