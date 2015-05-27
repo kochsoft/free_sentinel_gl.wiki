@@ -38,7 +38,7 @@ consciousness that is the player) to progress into a new landscape.
 using my trusty smartphone and put together using the Gimp. Sound samples I took using the App
 "Smart Voice Recorder" (writing directly into .wav files) and pepped them for the game using
 Audacity. Development itself was done using both vim and KDevelop. The eye icon of the game is
-based on an Eye of Horus icon I found on http://www.clipartbest.com/. I would like to credit the
+based on an Eye of Horus icon I found on <a href="http://www.clipartbest.com/">http://www.clipartbest.com/</a>. I would like to credit the
 artist here, however no name was attached to the graphic.
 </p>
 <h3>Installation procedure</h3>
@@ -89,7 +89,7 @@ may lead to errors like <i>QOpenGLWidget not found</i>. If that happens simply r
 </p>
 
 <h4>I'd like to change the framerate.</h4>
-Some options, most notably the framerate setting (which defaults to 24) are not yet set into
+Some options, most notably the framerate setting (which defaults to 24), are not yet set into
 a proper Qt setup window. These settings may be found and adjusted within
 <pre>
 src/include/config.h
