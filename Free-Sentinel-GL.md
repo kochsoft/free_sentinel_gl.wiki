@@ -68,5 +68,7 @@ set(CMAKE_PREFIX_PATH "/home/kochmn/sw/Qt/Qt_5_4/5.4/gcc_64/lib/cmake/")
 </pre>
 <p>
 You will find such a line commented out within CMakeLists.txt. Just decomment it and adjust it
-as befits your own system.
+as befits your own system. Note: After a failed first attempt CMake may already have generated some
+files from a putative system Qt of lower version contradicting the correct local Qt installation. This
+may lead to errors like <i>QOpenGLWidget not found</i>. If that happens simply run <code>./clean.sh</code> and try again.
 </p>
