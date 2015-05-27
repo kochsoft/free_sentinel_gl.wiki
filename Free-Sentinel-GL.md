@@ -36,7 +36,7 @@ artist here, however no name was attached to the graphic.
 So far this program was written with Linux in mind. However, being based on pure Qt 5.4 it should
 be a quite straight-forward task to bring it to alternative operative systems.
 
-<h4>Prerequisits</h4>
+<h4>Prerequisites</h4>
 On a Linux environment you are going to need
 <ol>
 <li>cmake support for compilation</li>
