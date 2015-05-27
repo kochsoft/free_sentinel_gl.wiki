@@ -55,6 +55,7 @@ in 'modern openGL', version 3 on my computer. However, I believe 2.0 should be f
 This should compile <i>Free Sentinel GL</i> on your PC generating within ./build the executable <code>./sentinel</code>
 </p>
 <h3>Trouble-shooting</h3>
+<h4>'cmake .' does not seem to find my Qt 5.4 installation.</h4>
 <p>
 If you have, like me on my almost clean Debian machine, a local installation of Qt 5.4 it may
 become necessary to set your cmake prefix path within the CMakeLists.txt to something appropriate
@@ -72,3 +73,10 @@ as befits your own system. Note: After a failed first attempt CMake may already 
 files from a putative system Qt of lower version contradicting the correct local Qt installation. This
 may lead to errors like <i>QOpenGLWidget not found</i>. If that happens simply run <code>./clean.sh</code> and try again.
 </p>
+
+<h4>I'd like to change the framerate.</h4>
+Some options, most notably the framerate setting (which defaults to 24) are not yet set into
+a proper Qt setup window. These settings may be found and adjusted within
+<pre>
+src/include/config.h
+</pre>
