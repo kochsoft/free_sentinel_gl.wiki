@@ -52,6 +52,7 @@ in 'modern openGL', version 3.0 on my computer. However, I believe 2.0 should be
 </pre></li>
 <li>Within ./build say <code>cmake .</code> (mind the period symbol! It is important) to parse CMakeLists.txt into everything needed in order to</li>
 <li>still within ./build say <code>make</code></li>
+<li>Then be patient. Especially the building process of <code>qrc_application.cpp.o</code> may take some time. There are quite a few resource files (most notably the texture graphics) to be processed.</li>
 </ol>
 </p>
 <p>
