@@ -21,23 +21,19 @@ consciousness that is the player) to progress into a new landscape.
 </tr><tr>
 </tr>
 <td>
-<img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/defeat.png" alt="Defeated" width=300 />
+<img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/mars.png" alt="Mars" width=300 />
 </td><td>
 <img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/caught_by_meanie.png" alt="Caught by a meanie" width=300 />
 </td>
 <tr>
-<td>Turned into a tree</td>
+<td>The rocky road to Olympus Mons</td>
 <td>Caught by a meanie</td>
 </tr>
 </table> 
 </p>
 <p>
-3D models were done in Blender, textures where photographed
-using my trusty smartphone and put together using the Gimp. Sound samples I took using the App
-"Smart Voice Recorder" (writing directly into .wav files) and pepped them for the game using
-Audacity. Development itself was done using both vim and KDevelop. The eye icon of the game is
-based on an Eye of Horus icon I found on <a href="http://www.clipartbest.com/">http://www.clipartbest.com/</a>. I would like to credit the
-artist here, however no name was attached to the graphic.
+3D models were done in Blender, most of the textures were photographed somewhere between Bochum and Frankfurt am Main in Germany using my trusty smartphone and put together using the Gimp. Sound samples I took using the App "Smart Voice Recorder" (writing directly into .wav files) and pepped them for the game using
+Audacity. Development itself was done using both vim and KDevelop.
 </p>
 <h3>Installation procedure</h3>
 <p>
@@ -91,3 +87,12 @@ a proper Qt setup window. These settings may be found and adjusted within
 <pre>
 src/include/config.h
 </pre>
+
+<h3>Acknowledgements</h3>
+<ul>
+<li>The eye icon of the game is based on an Eye of Horus icon I found on <a href="http://www.clipartbest.com/">http://www.clipartbest.com/</a>. I would like to credit the artist here, however no name was attached to the graphic.
+</li>
+<li>The dome image of the mars scenery is based on a picture taken by the Pathfinder in 1999 as depicted in Wikipedia: <a href="http://en.wikipedia.org/wiki/Extraterrestrial_skies">http://en.wikipedia.org/wiki/Extraterrestrial_skies</a>. The original of the icon hidden on that scene may be found <a href="http://en.wikipedia.org/wiki/Curiosity_%28rover%29">here</a>.
+</li>
+<li>My general gratitude goes to the people who seemingly enjoy answering noob questions on the <a href="stackoverflow.com">stackoverflow.com</a> forum. There were some times I would have been seriously stuck without their help.</li>
+</ul>
