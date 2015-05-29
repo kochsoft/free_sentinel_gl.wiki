@@ -96,3 +96,15 @@ src/include/config.h
 </li>
 <li>My general gratitude goes to the people who seemingly enjoy answering noob questions on the <a href="stackoverflow.com">stackoverflow.com</a> forum. There were some times I would have been seriously stuck without their help.</li>
 </ul>
+
+<h3>Prominent ToDos</h3>
+<ul>
+<li>The campaign mode needs some more work. As it stands it keeps the choice of planet
+too constant. Simplest and cleanest probably would be to have it just encode a random seed and
+a difficulty setting and then use the 'challenge' facility.</li>
+<li>Corner slopes apparently tend to have their textures on the wrong side.</li>
+<li>There are several code clean-up issues in Widget_openGl.cpp. Most notably the
+methods for drawing objects and for drawing landscape tiles have too much code redundancy
+between them. Also there are some methods that should be shoved into the Game class.</li>
+<li>The scenery textures need completion.</li>
+</ul>
