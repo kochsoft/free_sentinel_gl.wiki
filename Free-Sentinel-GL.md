@@ -43,7 +43,7 @@ be a quite straight-forward task to bring it to alternative operative systems.
 <h4>Prerequisites</h4>
 On a Linux environment you are going to need
 <ol>
-<li>cmake support for compilation</li>
+<li>cmake support for compilation (<code>cmake_minimum_required(VERSION 2.8.11)</code>)</li>
 <li>Qt >=5.4</li>
 <li>appropriate openGL support. GLSL shaders use '#version 120' i.e. they require openGL 2.1. The program is tested using openGL version 3.0 though.</li>
 </ol>
