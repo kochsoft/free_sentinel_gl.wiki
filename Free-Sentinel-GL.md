@@ -55,7 +55,8 @@ On a Linux environment you are going to need
 </pre></li>
 <li>Within ./build say <code>cmake .</code> (mind the period symbol! It is important) to parse CMakeLists.txt into everything needed in order to</li>
 <li>still within ./build say <code>make</code></li>
-<li>Then be patient. Especially the building process of <code>qrc_application.cpp.o</code> may take some time. There are quite a few resource files (most notably the texture graphics) to be processed.</li>
+<li>Then be patient. Especially the building process of <code>qrc_application.cpp.o</code> may take some time. There are quite a few resource files (most notably the texture graphics) to be processed.
+On my system it takes about an hour.</li>
 </ol>
 </p>
 <p>
@@ -95,7 +96,7 @@ src/include/config.h
 <li>The dome image of the mars scenery is based on a picture taken by the Pathfinder in 1999 as depicted in Wikipedia: <a href="http://en.wikipedia.org/wiki/Extraterrestrial_skies">http://en.wikipedia.org/wiki/Extraterrestrial_skies</a>. The original of the icon hidden on that scene may be found <a href="http://en.wikipedia.org/wiki/Curiosity_%28rover%29">here</a>.
 </li>
 <li>The sky above the moon scenery, too, is based on a picture I found on Wikipedia:
-<a href="http://en.wikipedia.org/wiki/Extraterrestrial_skies">http://en.wikipedia.org/wiki/Extraterrestrial_skies</a>. The pciture originally was taken by Apollo 8 on December 24th 1968.
+<a href="http://en.wikipedia.org/wiki/Extraterrestrial_skies">http://en.wikipedia.org/wiki/Extraterrestrial_skies</a>. The picture originally was taken by Apollo 8 on December 24th 1968.
 Also I credit A.C. Clarke for the inspiration to a 'moon tree'
 bearing the most simplistic texture ever :-)</li>
 <li>For the asteroidical scenery Wikipedia was still absolutely indispensible.
