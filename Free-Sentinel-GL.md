@@ -28,6 +28,11 @@ consciousness that is the player) to progress into a new landscape.
 <tr>
 <td>The rocky road to Olympus Mons</td>
 <td>Caught by a meanie</td>
+</tr><tr>
+<td><img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/moondust.png" alt="TMA_4" width=300 /></td><td>
+<img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/outer_space.png" alt="outer_space" width=300 /></td>
+</tr><tr>
+<td>TMA-4</td><td>Life in outer space</td>
 </tr>
 </table> 
 </p>
