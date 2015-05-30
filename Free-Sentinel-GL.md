@@ -119,7 +119,6 @@ The stellar background is a depiction of the horsehead nebula: <a href="http://e
 too constant. Simplest and cleanest probably would be to have it just encode a random seed and
 a difficulty setting and then use the 'challenge' facility.</li>
 <li>Corner slopes apparently tend to have their textures on the wrong side.</li>
-<li>There are several code clean-up issues in Widget_openGl.cpp. Most notably the
-methods for drawing objects and for drawing landscape tiles have too much code redundancy
-between them. Also there are some methods that should be shoved into the Game class.</li>
+<li>There are a few code clean-up issues in Widget_openGl.cpp.
+Also there are some methods that should be shoved into the Game class.</li>
 </ul>
