@@ -49,8 +49,8 @@ be a quite straight-forward task to bring it to alternative operative systems.
 On a Linux environment you are going to need
 <ol>
 <li>A c++ compiler (I use g++ (Debian 4.9.2-10) 4.9.2; I read a comprehensive Debian/Ubuntu package containing all one needs would be <code>build-essential</code>)</li>
-<li><code>cmake</code> support for compilation (version &ge; 2.8.11</li>
-<li>Qt >=5.4. Download and install it from <a href="http://www.qt.io/download/">http://www.qt.io/download/</a></li>
+<li><code>cmake</code> support for compilation (version &ge; 2.8.11)</li>
+<li>Qt&ge;5.4. Download and install it from <a href="http://www.qt.io/download/">http://www.qt.io/download/</a></li>
 <li>appropriate openGL support. GLSL shaders use '#version 120' i.e. they require openGL 2.1. The program is tested using openGL version 3.0 though. I am not entirely sure, but I believe on a Debian-like system you ought to be fine with installing <code>mesa-common-dev</code></li>
 <li>You may also want <code>git</code> for a stylish download of <i>Free Sentinel GL</i>.</li>
 </ol>
