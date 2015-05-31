@@ -48,30 +48,32 @@ be a quite straight-forward task to bring it to alternative operative systems.
 <h4>Prerequisites</h4>
 On a Linux environment you are going to need
 <ol>
-<li>cmake support for compilation (<code>cmake_minimum_required(VERSION 2.8.11)</code>)</li>
-<li>Qt >=5.4</li>
-<li>appropriate openGL support. GLSL shaders use '#version 120' i.e. they require openGL 2.1. The program is tested using openGL version 3.0 though.</li>
+<li>A c++ compiler (I use g++ (Debian 4.9.2-10) 4.9.2; I read a comprehensive Debian/Ubuntu package containing all one needs would be <code>build-essential</code>)</li>
+<li><code>cmake</code> support for compilation (version &ge; 2.8.11</li>
+<li>Qt >=5.4. Download and install it from <a href="http://www.qt.io/download/">http://www.qt.io/download/</a></li>
+<li>appropriate openGL support. GLSL shaders use '#version 120' i.e. they require openGL 2.1. The program is tested using openGL version 3.0 though. I am not entirely sure, but I believe on a Debian-like system you ought to be fine with installing <code>mesa-common-dev</code></li>
+<li>You may also want <code>git</code> for a stylish download of <i>Free Sentinel GL</i>.</li>
 </ol>
 </p>
 <p>
 <h4>Installation procedure</h4>
 <ol>
-<li>Download this repository to your computer. To this end go to the directory you would like to have the program in and say <pre>git clone https://github.com/kochsoft/free_sentinel_gl
+<li>Download this repository to your computer. To this end, using git, go to the directory you would like to have the program in and say <pre>git clone https://github.com/kochsoft/free_sentinel_gl
 </pre></li>
-<li>Within ./build say <code>cmake .</code> (mind the period symbol! It is important) to parse CMakeLists.txt into everything needed in order to</li>
-<li>still within ./build say <code>make</code></li>
-<li>Then be patient. Especially the building process of <code>qrc_application.cpp.o</code> may take some time. There are quite a few resource files (most notably the texture graphics) to be processed.
-On my system it takes about an hour.</li>
+<li>Within <code>./free_sentinel_gl/sentinel/build</code> say <code>cmake .</code> (mind the period symbol! It is important) to parse the CMakeLists.txt file into the required make file set. If that fails take a look at trouble shooting below. If not:</li>
+<li>Still within <code>./free_sentinel_gl/sentinel/build</code> say <code>make</code></li>
+<li>Then <b>be patient</b>. Especially the building process of <code>qrc_application.cpp.o</code> may take some time. There are quite a few resource files (most notably the texture graphics) to be processed.
+On my system (an acer aspire 5750g laptop with an 8 core intel i7-2630QM) it takes about an hour.</li>
 </ol>
 </p>
 <p>
-This should compile <i>Free Sentinel GL</i> on your PC generating within ./build the executable <code>./sentinel</code>
+This should compile the game on your PC generating within <code>./free_sentinel_gl/sentinel/build</code> the executable <code>./sentinel</code>
 </p>
 <h3>Trouble-shooting</h3>
 <h4>'cmake .' does not seem to find my Qt 5.4 installation.</h4>
 <p>
 If you have, like me on my almost clean Debian machine, a local installation of Qt 5.4 it may
-become necessary to set your cmake prefix path within the CMakeLists.txt to something appropriate
+become necessary to set the cmake prefix path within <code>./free_sentinel_gl/sentinel/build/CMakeLists.txt</code> to something appropriate
 so that CMake may find its Qt 5.4 cmake files.
 </p>
 <p>
@@ -81,17 +83,14 @@ On my machine this would be
 set(CMAKE_PREFIX_PATH "/home/kochmn/sw/Qt/Qt_5_4/5.4/gcc_64/lib/cmake/")
 </pre>
 <p>
-You will find such a line commented out within CMakeLists.txt. Just decomment it and adjust it
-as befits your own system. Note: After a failed first attempt CMake may already have generated some
-files from a putative system Qt of lower version contradicting the correct local Qt installation. This
-may lead to errors like <i>QOpenGLWidget not found</i>. If that happens simply run <code>./clean.sh</code> and try again.
+You will find such a line commented out within <code>CMakeLists.txt</code>. Just decomment it and adjust the path to match the situation on your own system. Note: After a failed first attempt CMake may already have generated some files from a putative system Qt of lower version contradicting the correct local Qt installation. This may lead to errors like <i>QOpenGLWidget not found</i>. If that happens simply run <code>./clean.sh</code> and try <code>cmake . && make</code> again.
 </p>
 
 <h4>I'd like to change the framerate.</h4>
 Some options, most notably the framerate setting (which defaults to 24), are not yet set into
 a proper Qt setup window. These settings may be found and adjusted within
 <pre>
-src/include/config.h
+./free_sentinel_gl/sentinel/src/include/config.h
 </pre>
 
 <h3>Acknowledgements</h3>
@@ -102,7 +101,7 @@ src/include/config.h
 </li>
 <li>The sky above the moon scenery, too, is based on a picture I found on Wikipedia:
 <a href="http://en.wikipedia.org/wiki/Extraterrestrial_skies">http://en.wikipedia.org/wiki/Extraterrestrial_skies</a>. The picture originally was taken by Apollo 8 on December 24th 1968.
-Also I credit A.C. Clarke for the inspiration to a 'moon tree'
+Also I credit A.C. Clarke for the inspiration to an especially sentinel-like 'moon tree'
 bearing the most simplistic texture ever :-)</li>
 <li>For the asteroidical scenery Wikipedia was still absolutely indispensible.
 First the horizon is a section
@@ -119,6 +118,4 @@ The stellar background is a depiction of the horsehead nebula: <a href="http://e
 too constant. Simplest and cleanest probably would be to have it just encode a random seed and
 a difficulty setting and then use the 'challenge' facility.</li>
 <li>Corner slopes apparently tend to have their textures on the wrong side.</li>
-<li>There are a few code clean-up issues in Widget_openGl.cpp.
-Also there are some methods that should be shoved into the Game class.</li>
 </ul>
