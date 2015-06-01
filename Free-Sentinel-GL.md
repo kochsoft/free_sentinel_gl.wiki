@@ -114,8 +114,5 @@ The stellar background is a depiction of the horsehead nebula: <a href="http://e
 
 <h3>Prominent ToDos</h3>
 <ul>
-<li>The campaign mode needs some more work. As it stands it keeps the choice of planet
-too constant. Simplest and cleanest probably would be to have it just encode a random seed and
-a difficulty setting and then use the 'challenge' facility.</li>
 <li>Corner slopes apparently tend to have their textures on the wrong side.</li>
 </ul>
