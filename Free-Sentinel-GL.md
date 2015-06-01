@@ -50,7 +50,7 @@ On a Linux environment you are going to need
 <ol>
 <li>A c++ compiler (I use g++ (Debian 4.9.2-10) 4.9.2; I read a comprehensive Debian/Ubuntu package containing all one needs would be <code>build-essential</code>)</li>
 <li><code>cmake</code> support for compilation (version &ge; 2.8.11)</li>
-<li>Qt&ge;5.4. If your distribution does not yet support it directly download and install it from <a href="http://www.qt.io/download/">http://www.qt.io/download/</a>. In that case also read the <i>trouble shooting</i> section below where I explain how to setup the cmake prefix path in order to to have cmake find a local installation of Qt 5.4.</li>
+<li>Qt&ge;5.4. If your distribution does not yet support it directly download and install it from <a href="http://www.qt.io/download/">http://www.qt.io/download/</a></li>
 <li>appropriate openGL support. GLSL shaders use '#version 120' i.e. they require openGL 2.1. The program is tested using openGL version 3.0 though. I am not entirely sure, but I believe on a Debian-like system you ought to be fine with installing <code>mesa-common-dev</code></li>
 <li>You may also want <code>git</code> for a stylish download of <i>Free Sentinel GL</i>.</li>
 </ol>
@@ -60,7 +60,7 @@ On a Linux environment you are going to need
 <ol>
 <li>Download this repository to your computer. To this end, using git, go to the directory you would like to have the program in and say <pre>git clone https://github.com/kochsoft/free_sentinel_gl
 </pre></li>
-<li>Within <code>./free_sentinel_gl/sentinel/build</code> say <code>cmake .</code> (mind the period symbol! It is important) to parse the CMakeLists.txt file into the required make file set. If that fails take a look at trouble shooting below. If not:</li>
+<li>Within <code>./free_sentinel_gl/sentinel/build</code> say <code>cmake .</code> (mind the period symbol! It is important) to parse the CMakeLists.txt file into the required make file set. If that fails cmake probably could not find your Qt 5.4 installation. <a href="#cmake--does-not-seem-to-find-my-qt-54-installation">If that is the case take a look at trouble shooting below.</a></li>
 <li>Still within <code>./free_sentinel_gl/sentinel/build</code> say <code>make</code></li>
 <li>Then <b>be patient</b>. Especially the building process of <code>qrc_application.cpp.o</code> may take some time. There are quite a few resource files (most notably the texture graphics) to be processed.
 On my system (an acer aspire 5750g laptop with an 8 core intel i7-2630QM) it takes about an hour.</li>
