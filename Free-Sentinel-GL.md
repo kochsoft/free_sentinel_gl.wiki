@@ -93,6 +93,12 @@ a proper Qt setup window. These settings may be found and adjusted within
 ./free_sentinel_gl/sentinel/src/include/config.h
 </pre>
 
+<h4>I don't like the default settings for some of the game options.</h4>
+For this, too, there is no setup form. Nor are these options held within config.h.
+Instead you will have to tinker with the qt user interface XML file,
+<code>/free_sentinel_gl/sentinel/src/ui/dialog_setup_game.ui</code>, directly.
+This easiest using the Qt designer.
+
 <h3>Acknowledgements</h3>
 <ul>
 <li>The eye icon of the game is based on an Eye of Horus icon I found on <a href="http://www.clipartbest.com/">http://www.clipartbest.com/</a>. I would like to credit the artist here, however no name was attached to the graphic.
