@@ -97,7 +97,7 @@ a proper Qt setup window. These settings may be found and adjusted within
 For this, too, there is no setup form. Nor are these options held within config.h.
 Instead you will have to tinker with the qt user interface XML file,
 <code>/free_sentinel_gl/sentinel/src/ui/dialog_setup_game.ui</code>, directly.
-This easiest using the Qt designer.
+This is easiest using the Qt designer.
 
 <h3>Acknowledgements</h3>
 <ul>
