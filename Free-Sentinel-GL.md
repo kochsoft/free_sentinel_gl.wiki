@@ -120,5 +120,6 @@ The stellar background is a depiction of the horsehead nebula: <a href="http://e
 
 <h3>Prominent ToDos</h3>
 <ul>
-<li>Corner slopes apparently tend to have their textures on the wrong side.</li>
+<li>Wait for Qt 5.4 to come out of 'experimental' and build a debian package.</li>
+<li>Do a windows port in .NET.</li>
 </ul>
