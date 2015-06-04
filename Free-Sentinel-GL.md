@@ -32,7 +32,7 @@ consciousness that is the player) to progress into a new landscape.
 <td><img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/moondust.png" alt="TMA_4" width=300 /></td><td>
 <img src="https://github.com/kochsoft/free_sentinel_gl/blob/master/screenshots/outer_space.png" alt="outer_space" width=300 /></td>
 </tr><tr>
-<td>TMA-4</td><td>Life in outer space</td>
+<td>T.M.A.-4</td><td>Life in outer space</td>
 </tr>
 </table> 
 </p>
